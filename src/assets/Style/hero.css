@@ -1,0 +1,189 @@
+/* Heading font (navbar la irukkura same font) */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500&display=swap");
+
+/* Page la sideways scroll bar varaama */
+body {
+  overflow-x: hidden;
+}
+
+/* Hero main box - bg colour navbar mari lilac */
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 85vh;
+  background-color: var(--lilac);
+  /* Sideways overflow varaama */
+  overflow-x: clip;
+  /* Sofa keela paathi theriyum, adhukku idam */
+  margin-bottom: 12vw;
+}
+
+/* Ella images ku common */
+.hero-img {
+  position: absolute;
+  height: auto;
+}
+
+/* ---------- LEFT SIDE ---------- */
+
+/* Palm plant - half screen ku veliya */
+.hero4 {
+  left: -10vw;
+  bottom: 0;
+  width: 20vw;
+  z-index: 1;
+}
+
+/* Tall shelf - innum left ku, height um perusa */
+.hero5 {
+  left: -1vw;
+  bottom: -3.9vw;
+  width: 32vw;
+  z-index: 2;
+}
+
+/* ---------- CENTER ---------- */
+
+/* Center content - konjam left ku nagathirukku */
+.hero-content {
+  position: relative;
+  left: -4.5vw;
+  z-index: 4;
+  max-width: 520px;
+  margin: 0 auto;
+  padding-top: 9vh;
+  text-align: center;
+}
+
+/* Heading */
+.hero-title {
+  margin: 0 0 18px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--indigo);
+}
+
+/* Content paragraph */
+.hero-text {
+  margin: 0 0 18px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--indigo);
+}
+
+/* Slogan */
+.hero-slogan {
+  margin: 0 0 26px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-style: italic;
+  color: var(--indigo);
+}
+
+/* Button */
+.hero-btn {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--lilac);
+  text-decoration: none;
+  padding: 12px 34px;
+  border: 2px solid var(--indigo);
+  border-radius: 30px;
+  background-color: var(--indigo);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Button hover */
+.hero-btn:hover {
+  background-color: transparent;
+  color: var(--indigo);
+}
+
+/* Sofa - half hero ku ulla, half keela (left ku nagathirukku) */
+.sofa-box {
+  position: absolute;
+  left: 45.5%;
+  bottom: 0;
+  transform: translate(-50%, 50%);
+  z-index: 2;
+  width: 43vw;
+}
+
+.sofa-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- RIGHT SIDE ---------- */
+
+/* Wall cubes - navbar ku keela otti, perusa */
+.hero7 {
+  right: 15vw;
+  top: 0;
+  width: 16vw;
+  z-index: 1;
+}
+
+/* Sideboard with vases - keela otti, perusa */
+.hero6 {
+  right: 12.6vw;
+  bottom: -0.8vw;
+  width: 21.5vw;
+  z-index: 2;
+}
+
+/* Wooden stand - right edge la half screen ku veliya, mela uyarthirukku */
+.hero8 {
+  right: -15vw;
+  bottom: 6.2vw;
+  width: 30vw;
+  z-index: 1;
+}
+
+/* Dry flower vases - stand mela ukkaruthu */
+.hero1 {
+  right: -1.7vw;
+  bottom: 20.7vw;
+  width: 12vw;
+  z-index: 2;
+}
+
+/* Navy vase - keela otti, perusa */
+.hero2 {
+  right: -3vw;
+  bottom: -1.7vw;
+  width: 17vw;
+  z-index: 1;
+}
+
+/* ---------- CHINNA SCREEN ---------- */
+@media (max-width: 800px) {
+  .hero-title {
+    font-size: 30px;
+  }
+
+  .hero-content {
+    left: 0;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  /* Idam kammi ah irukkradhala sila images hide */
+  .hero5,
+  .hero7,
+  .hero8,
+  .hero1 {
+    display: none;
+  }
+
+  .sofa-box {
+    left: 50%;
+    width: 70vw;
+  }
+}

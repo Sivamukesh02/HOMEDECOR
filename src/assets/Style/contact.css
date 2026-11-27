@@ -1,0 +1,284 @@
+/* Contact page - background white */
+.contact-page {
+  background-color: #ffffff;
+  padding-bottom: 80px;
+}
+
+/* Main heading - full width la lilac strip */
+.contact-heading {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 26px 6vw;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: var(--indigo);
+  background-color: var(--lilac);
+}
+
+/* ---------- SECTION 1 : Decor + Form ---------- */
+
+/* Section - margin */
+.contact-section {
+  margin: 70px 6vw 0 6vw;
+}
+
+/* Box - lilac bg, border radius, 2 columns */
+.contact-box {
+  display: grid;
+  grid-template-columns: 0.9fr 1.2fr;
+  gap: 40px;
+  padding: 50px 50px 0 30px;
+  box-sizing: border-box;
+  border-radius: 30px;
+  background-color: var(--lilac);
+  overflow: hidden;
+}
+
+/* Left decor set - images keela otti */
+.contact-decor {
+  position: relative;
+  min-height: 620px;
+}
+
+/* Palm plant - tall */
+.contact-palm {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 95%;
+  width: auto;
+}
+
+/* Dry flower vases - palm pakkathula */
+.contact-vases {
+  position: absolute;
+  right: 0;
+  bottom: -2%;
+  height: 42%;
+  width: auto;
+}
+
+/* Right side form area */
+.contact-form-area {
+  padding-bottom: 50px;
+}
+
+/* Heading */
+.contact-title {
+  margin: 0 0 12px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--indigo);
+}
+
+/* Sub text */
+.contact-sub {
+  margin: 0 0 26px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--indigo);
+}
+
+/* Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Each input row (icon + input) */
+.contact-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  border: 2px solid var(--indigo);
+  border-radius: 14px;
+  background-color: #ffffff;
+  transition: box-shadow 0.4s ease;
+}
+
+/* Focus - konjam glow */
+.contact-field:focus-within {
+  box-shadow: 0 0 0 4px rgba(39, 38, 97, 0.2);
+}
+
+/* Message box - icon mela irukkum */
+.contact-field-area {
+  align-items: flex-start;
+  padding-top: 16px;
+}
+
+/* Icon */
+.field-icon {
+  flex-shrink: 0;
+  font-size: 16px;
+  color: var(--indigo);
+}
+
+/* Input and textarea */
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  padding: 15px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  color: var(--indigo);
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+
+.contact-field textarea {
+  padding: 0 0 15px 0;
+  resize: none;
+}
+
+/* Send button */
+.contact-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 34px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--lilac);
+  border: 2px solid var(--indigo);
+  border-radius: 30px;
+  background-color: var(--indigo);
+  cursor: pointer;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Button hover */
+.contact-btn:hover {
+  background-color: transparent;
+  color: var(--indigo);
+}
+
+/* Success message */
+.contact-success {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  color: var(--indigo);
+}
+
+/* ---------- SECTION 2 : Shop Now box ---------- */
+
+/* Section - margin */
+.cta-section {
+  margin: 80px 6vw 0 6vw;
+}
+
+/* Box - bg colour, border radius */
+.cta-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 420px;
+  padding: 50px 28vw 50px 50px;
+  box-sizing: border-box;
+  border: 2px solid var(--indigo);
+  border-radius: 30px;
+  background-color: var(--lilac);
+  overflow: hidden;
+}
+
+/* Content */
+.cta-content {
+  max-width: 620px;
+}
+
+/* Slogan */
+.cta-slogan {
+  margin: 0 0 16px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--indigo);
+}
+
+/* Content text */
+.cta-text {
+  margin: 0 0 26px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--indigo);
+}
+
+/* Shop Now button */
+.cta-btn {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--lilac);
+  text-decoration: none;
+  padding: 12px 34px;
+  border: 2px solid var(--indigo);
+  border-radius: 30px;
+  background-color: var(--indigo);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Button hover */
+.cta-btn:hover {
+  background-color: transparent;
+  color: var(--indigo);
+}
+
+/* Right side image - keela otti */
+.cta-img {
+  position: absolute;
+  right: 4vw;
+  bottom: -1vw;
+  height: 95%;
+  width: auto;
+}
+
+/* Medium / chinna screen */
+@media (max-width: 900px) {
+  .contact-heading {
+    font-size: 30px;
+  }
+
+  .contact-box {
+    grid-template-columns: 1fr;
+    padding: 30px 20px;
+  }
+
+  /* Idam kammi ah irukkradhala decor hide */
+  .contact-decor {
+    display: none;
+  }
+
+  .contact-form-area {
+    padding-bottom: 0;
+  }
+
+  .cta-box {
+    padding: 40px 24px;
+  }
+
+  .cta-img {
+    display: none;
+  }
+
+  .cta-slogan {
+    font-size: 28px;
+  }
+}

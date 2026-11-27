@@ -1,0 +1,149 @@
+/* Products page - background white */
+.prod-page {
+  --lilac-dark: hsl(260, 36%, 76%);
+  background-color: #ffffff;
+  padding-bottom: 80px;
+}
+
+/* Section mela gap */
+.prod-section {
+  padding-top: 60px;
+}
+
+/* Heading - full width la lilac strip */
+.prod-heading {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 40px 0;
+  padding: 22px 6vw;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--indigo);
+  background-color: var(--lilac);
+}
+
+/* Cards grid */
+.prod-grid {
+  display: grid;
+  gap: 28px;
+  padding: 0 6vw;
+}
+
+/* Washroom - 4 cards oru line la */
+.prod-grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* Matha sections - 3 cards oru line la */
+.prod-grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Each card - image + content join aagi border radius */
+.prod-card {
+  border: 2px solid var(--lilac-dark);
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: var(--lilac);
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Card hover - border colour maarum + shadow */
+.prod-card:hover {
+  border-color: var(--indigo);
+  box-shadow: 0 10px 25px rgba(39, 38, 97, 0.25);
+}
+
+/* Image box - zoom veliya theriyama irukka */
+.prod-img-box {
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+}
+
+/* Image */
+.prod-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* Image hover - zoom */
+.prod-card:hover .prod-img {
+  transform: scale(1.1);
+}
+
+/* Image keela content - lilac background */
+.prod-info {
+  padding: 20px 16px 24px 16px;
+  text-align: center;
+  background-color: var(--lilac);
+}
+
+/* Product name */
+.prod-name {
+  margin: 0 0 8px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--indigo);
+}
+
+/* Amount - normal text (₹ + number), special font illa */
+.prod-rate {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: var(--indigo);
+}
+
+/* Slogan */
+.prod-slogan {
+  margin: 0 0 18px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--indigo);
+}
+
+/* Button */
+.prod-btn {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--lilac);
+  padding: 10px 28px;
+  border: 2px solid var(--indigo);
+  border-radius: 30px;
+  background-color: var(--indigo);
+  cursor: pointer;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Button hover */
+.prod-btn:hover {
+  background-color: transparent;
+  color: var(--indigo);
+}
+
+/* Medium screen */
+@media (max-width: 1100px) {
+  .prod-grid-4,
+  .prod-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Chinna screen */
+@media (max-width: 600px) {
+  .prod-heading {
+    font-size: 26px;
+  }
+
+  .prod-grid-4,
+  .prod-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}

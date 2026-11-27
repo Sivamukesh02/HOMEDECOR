@@ -1,0 +1,236 @@
+/* Card border ku konjam dark lilac */
+.items-section,
+.review-section {
+  --lilac-dark: hsl(260, 36%, 76%);
+}
+
+/* Section heading (rendu section kum) */
+.section-title {
+  margin: 0 0 40px 0;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--indigo);
+}
+
+/* ---------- SECTION 1 : Decor items ---------- */
+
+/* Section mela gap */
+.items-section {
+  margin-top: 80px;
+  padding: 0 6vw;
+}
+
+/* 4 cards oru line la */
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Each card - image + content join aagi border radius */
+.item-card {
+  border: 2px solid var(--lilac-dark);
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: var(--lilac);
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Card hover - border colour maarum + shadow */
+.item-card:hover {
+  border-color: var(--indigo);
+  box-shadow: 0 10px 25px rgba(39, 38, 97, 0.25);
+}
+
+/* Image box - zoom veliya theriyama irukka */
+.item-img-box {
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+}
+
+/* Image */
+.item-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* Image hover - zoom */
+.item-card:hover .item-img {
+  transform: scale(1.1);
+}
+
+/* Image keela content - lilac background */
+.item-info {
+  padding: 20px 16px 24px 16px;
+  text-align: center;
+  background-color: var(--lilac);
+}
+
+/* Product name */
+.item-name {
+  margin: 0 0 8px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--indigo);
+}
+
+/* Rate - normal font */
+.item-rate {
+  margin: 0 0 8px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--indigo);
+}
+
+/* Slogan */
+.item-slogan {
+  margin: 0 0 18px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--indigo);
+}
+
+/* Button */
+.item-btn {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--lilac);
+  padding: 10px 28px;
+  border: 2px solid var(--indigo);
+  border-radius: 30px;
+  background-color: var(--indigo);
+  cursor: pointer;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Button hover */
+.item-btn:hover {
+  background-color: transparent;
+  color: var(--indigo);
+}
+
+/* ---------- SECTION 2 : Reviews ---------- */
+
+/* Section mela gap */
+.review-section {
+  margin-top: 80px;
+  margin-bottom: 80px;
+  padding: 0 6vw;
+}
+
+/* 3 cards */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Each review card */
+.review-card {
+  padding: 30px 26px;
+  border: 2px solid var(--lilac-dark);
+  border-radius: 20px;
+  background-color: var(--lilac);
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Review card hover */
+.review-card:hover {
+  border-color: var(--indigo);
+  box-shadow: 0 10px 25px rgba(39, 38, 97, 0.25);
+}
+
+/* Quote icon */
+.review-quote {
+  margin-bottom: 14px;
+  font-size: 28px;
+  color: var(--indigo);
+}
+
+/* Review message */
+.review-text {
+  margin: 0 0 18px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--indigo);
+}
+
+/* Rating stars */
+.review-stars {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: var(--indigo);
+}
+
+/* Customer row (avatar + name) */
+.review-user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Avatar circle */
+.review-avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 46px;
+  height: 46px;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--lilac);
+  border-radius: 50%;
+  background-color: var(--indigo);
+}
+
+/* Customer name */
+.review-name {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--indigo);
+}
+
+/* Customer place */
+.review-place {
+  margin: 2px 0 0 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  color: var(--indigo);
+}
+
+/* Medium screen */
+@media (max-width: 1100px) {
+  .items-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Chinna screen */
+@media (max-width: 600px) {
+  .section-title {
+    font-size: 30px;
+  }
+
+  .items-grid {
+    grid-template-columns: 1fr;
+  }
+}

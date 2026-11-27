@@ -1,0 +1,212 @@
+/* ---------- SECTION 1 : Wall design scene ---------- */
+
+/* Main box - lilac background (height perusa aakirukken) */
+.wall-section {
+  position: relative;
+  width: 100%;
+  height: 52vw;
+  margin-top: 80px;
+  background-color: var(--lilac);
+  /* Overflow varaama */
+  overflow: hidden;
+}
+
+/* Ella images ku common */
+.wall-img {
+  position: absolute;
+  height: auto;
+}
+
+/* Left top corner - mela irundhu thongum (perusa) */
+.wall-bag {
+  left: -2vw;
+  top: -0.3vw;
+  width: 19.5vw;
+  z-index: 2;
+}
+
+/* Bag pakkathula wall birds (perusa) */
+.wall-bird {
+  left: 15.6vw;
+  top: 4.7vw;
+  width: 20.8vw;
+  z-index: 1;
+}
+
+/* Right top corner - mela irundhu thongum (perusa) */
+.wall-flower {
+  right: -0.6vw;
+  top: -0.3vw;
+  width: 22vw;
+  z-index: 2;
+}
+
+/* Peacock - screen center, sofa mela (perusa) */
+.wall-peacock-box {
+  position: absolute;
+  left: 50%;
+  bottom: 18vw;
+  transform: translateX(-50%);
+  width: 30vw;
+  z-index: 1;
+}
+
+.wall-peacock-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Flower stands - keela, sofa rendu pakkamum (perusa) */
+.wall-stand-left {
+  left: 9vw;
+  bottom: -0.8vw;
+  width: 17vw;
+  z-index: 2;
+}
+
+.wall-stand-right {
+  right: 9vw;
+  bottom: -0.8vw;
+  width: 17vw;
+  z-index: 2;
+}
+
+/* Sofa - center, keela tharai la (perusa) */
+.wall-sofa-box {
+  position: absolute;
+  left: 50%;
+  bottom: -1vw;
+  transform: translateX(-50%);
+  width: 48vw;
+  z-index: 2;
+}
+
+.wall-sofa-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- SECTION 2 : Promo box ---------- */
+
+/* Section - margin */
+.promo-section {
+  margin: 80px 6vw;
+}
+
+/* Box - bg colour, border radius */
+.promo-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 400px;
+  padding: 50px 40px 50px 28vw;
+  box-sizing: border-box;
+  border: 2px solid var(--indigo);
+  border-radius: 30px;
+  background-color: var(--lilac);
+  overflow: hidden;
+}
+
+/* Left side vase - keela otti */
+.promo-vase {
+  position: absolute;
+  left: 4vw;
+  bottom: -1.7vw;
+  width: 17vw;
+  height: auto;
+}
+
+/* Content */
+.promo-content {
+  max-width: 620px;
+}
+
+/* Slogan */
+.promo-slogan {
+  margin: 0 0 16px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--indigo);
+}
+
+/* Content text */
+.promo-text {
+  margin: 0 0 26px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--indigo);
+}
+
+/* Shop Now button */
+.promo-btn {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--lilac);
+  text-decoration: none;
+  padding: 12px 34px;
+  border: 2px solid var(--indigo);
+  border-radius: 30px;
+  background-color: var(--indigo);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Button hover */
+.promo-btn:hover {
+  background-color: transparent;
+  color: var(--indigo);
+}
+
+/* Chinna screen */
+@media (max-width: 800px) {
+  .wall-section {
+    height: 100vw;
+  }
+
+  .wall-bag {
+    width: 28vw;
+  }
+
+  .wall-flower {
+    width: 30vw;
+  }
+
+  .wall-bird,
+  .wall-stand-left,
+  .wall-stand-right {
+    display: none;
+  }
+
+  .wall-peacock-box {
+    bottom: 32vw;
+    width: 56vw;
+  }
+
+  .wall-sofa-box {
+    width: 90vw;
+  }
+
+  .promo-box {
+    padding: 40px 24px;
+  }
+
+  .promo-vase {
+    display: none;
+  }
+
+  .promo-slogan {
+    font-size: 28px;
+  }
+}
+.Wall-Sec{
+    padding: 10px;
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    color: var(--indigo);
+}
